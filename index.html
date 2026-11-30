@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Güvenli Giriş Paneli</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .giris-kutusu {
+            background-color: #1e1e1e;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+            width: 300px;
+            text-align: center;
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+            background-color: #2c2c2c;
+            color: white;
+        }
+        button {
+            width: 97%;
+            padding: 10px;
+            background-color: #00ff88;
+            color: black;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover { background-color: #00cc6a; }
+        #mesaj { margin-top: 15px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="giris-kutusu">
+        <h2>Sisteme Giriş</h2>
+        <form onsubmit="kontrolEt(event)">
+            <input type="text" id="kadi" placeholder="Kullanıcı Adınız" required>
+            <input type="password" id="sifre" placeholder="Şifreniz" required>
+            <button type="submit">Giriş Yap</button>
+        </form>
+        <p id="mesaj"></p>
+    </div>
+
+    <script>
+        function kontrolEt(event) {
+            event.preventDefault(); // Sayfanın yenilenmesini engeller
+            
+            var kullanici = document.getElementById("kadi").value;
+            var parola = document.getElementById("sifre").value;
+            var mesajKutusu = document.getElementById("mesaj");
+
+            // KRİTİK GÜVENLİK HATASI: Şifre kontrolü tarayıcı tarafında yapılıyor!
+            if (kullanici === "admin" && parola === "Siber2026!") {
+                mesajKutusu.style.color = "#00ff88";
+                mesajKutusu.innerText = "Giriş Başarılı! Yönetici Paneline Hoş Geldiniz.";
+            } else {
+                mesajKutusu.style.color = "#ff4444";
+                mesajKutusu.innerText = "Hatalı kullanıcı adı veya şifre!";
+            }
+        }
+    </script>
+
+</body>
+</html>
