@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NOCHE | Kişisel Web Sitesi</title>
+
+<title>YUSUF | Kişisel Web Sitesi</title>
+<meta name="description" content="Yusuf'un kişisel web sitesi ve Instagram hesapları.">
 
 <style>
 * {
@@ -26,17 +28,21 @@ body {
     position: absolute;
     top: 25px;
     left: 28px;
+    text-align: left;
 }
 
 .logo h2 {
-    font-size: 36px;
-    letter-spacing: 6px;
+    font-size: 30px;
+    letter-spacing: 5px;
+    font-weight: bold;
 }
 
 .logo p {
-    font-size: 18px;
-    color: #999;
-    margin-top: 7px;
+    font-size: 19px;
+    font-weight: 600;
+    color: #ddd;
+    margin-top: 6px;
+    letter-spacing: 0.5px;
 }
 
 /* ANA ALAN */
@@ -54,7 +60,7 @@ body {
     font-weight: 600;
 }
 
-/* ARAMA */
+/* ARAMA ÇUBUĞU */
 
 .search-box {
     max-width: 500px;
@@ -80,15 +86,13 @@ body {
     color: #888;
 }
 
-/* HESAPLARI YAN YANA DİZ */
+/* INSTAGRAM HESAPLARI */
 
 .accounts {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
-
-/* HESAP KARTI */
 
 .insta-card {
     display: flex;
@@ -135,16 +139,21 @@ body {
     margin-top: 8px;
 }
 
+/* ARAMA SONUCU */
+
 .no-result {
     display: none;
     color: #aaa;
     padding: 20px;
 }
 
+/* ALT YAZI */
+
 footer {
     margin-top: 35px;
-    color: #666;
+    color: #777;
     font-size: 13px;
+    letter-spacing: 0.3px;
 }
 
 /* TELEFON UYUMLULUĞU */
@@ -160,11 +169,11 @@ footer {
     }
 
     .logo h2 {
-        font-size: 36px;
+        font-size: 30px;
     }
 
     .logo p {
-        font-size: 18px;
+        font-size: 19px;
     }
 
     .contact {
@@ -185,14 +194,20 @@ footer {
 
 <body>
 
+<!-- SOL ÜST BAŞLIK -->
+
 <div class="logo">
-    <h2>NOCHE</h2>
+    <h2>YUSUF</h2>
     <p>Kişisel Web Sitesi</p>
 </div>
+
+<!-- ANA İÇERİK -->
 
 <main class="contact">
 
     <h1>İletişim Bilgileri</h1>
+
+    <!-- ARAMA ÇUBUĞU -->
 
     <div class="search-box">
         <input
@@ -202,6 +217,8 @@ footer {
             oninput="searchAccounts()">
     </div>
 
+    <!-- INSTAGRAM HESAPLARI -->
+
     <div class="accounts">
 
         <a class="insta-card"
@@ -210,13 +227,15 @@ footer {
            rel="noopener noreferrer"
            data-search="yusufnp1 yusuf">
 
-            <img src="https://nochetap.github.io/yusuf.jpg"
-                 alt="Yusuf Instagram fotoğrafı">
+            <img
+                src="https://nochetap.github.io/yusuf.jpg"
+                alt="Yusuf Instagram fotoğrafı">
 
             <div class="account-info">
                 <div class="username">@yusufnp1</div>
                 <div class="instagram-label">Instagram</div>
             </div>
+
         </a>
 
         <a class="insta-card"
@@ -225,13 +244,15 @@ footer {
            rel="noopener noreferrer"
            data-search="efeee.is efe">
 
-            <img src="https://nochetap.github.io/yusuf.jpg"
-                 alt="Efe Instagram fotoğrafı">
+            <img
+                src="https://nochetap.github.io/yusuf.jpg"
+                alt="Efe Instagram fotoğrafı">
 
             <div class="account-info">
                 <div class="username">@efeee.is</div>
                 <div class="instagram-label">Instagram</div>
             </div>
+
         </a>
 
     </div>
@@ -240,14 +261,20 @@ footer {
         Hesap bulunamadı.
     </div>
 
-    <footer>© 2026 NOCHE</footer>
+    <footer>
+        © 2026 YUSUF - Tüm hakları saklıdır.
+    </footer>
 
 </main>
 
+<!-- ARAMA SİSTEMİ -->
+
 <script>
 function searchAccounts() {
-    const input = document.getElementById("searchInput")
-        .value.toLowerCase().trim();
+    const input = document
+        .getElementById("searchInput")
+        .value.toLowerCase()
+        .trim();
 
     const cards = document.querySelectorAll(".insta-card");
     let visibleCount = 0;
