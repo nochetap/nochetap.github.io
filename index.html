@@ -3,194 +3,147 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MAKAS STUDIO | Premium Barber</title>
-<meta name="description" content="MAKAS STUDIO - Profesyonel erkek kuaförü ve premium bakım deneyimi.">
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<title>METİN PHOTOGRAPHY | Profesyonel Fotoğrafçılık</title>
+<meta name="description" content="Metin Photography - Portre, düğün, etkinlik ve özel fotoğraf çekimleri.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Montserrat,sans-serif;background:#101010;color:white}
-:root{--gold:#c9a45c}
-header{
-height:85px;display:flex;align-items:center;
-justify-content:space-between;padding:0 8%;
-background:#080808;position:sticky;top:0;z-index:10;
-border-bottom:1px solid #292929
-}
-.logo{font-size:23px;font-weight:800;letter-spacing:3px;color:var(--gold)}
-nav{display:flex;gap:25px}
-nav a{color:#ddd;text-decoration:none;font-size:12px}
-nav a:hover{color:var(--gold)}
-.hero{
-min-height:620px;display:flex;align-items:center;padding:80px 10%;
-background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.3)),
-url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=85') center/cover
-}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#0b0b0b;color:#fff;font-family:Montserrat,sans-serif}
+a{text-decoration:none;color:inherit}
+header{height:85px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;background:#090909;border-bottom:1px solid #242424;position:sticky;top:0;z-index:10}
+.logo{font-family:'Playfair Display',serif;font-size:25px;letter-spacing:2px}
+.logo span{color:#c6a56a}
+nav{display:flex;gap:28px;font-size:12px;letter-spacing:1px}
+nav a:hover{color:#c6a56a}
+.hero{min-height:650px;display:flex;align-items:center;padding:80px 10%;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.2)),url('https://images.unsplash.com/photo- photographer') center/cover}
 .hero-content{max-width:650px}
-.eyebrow{color:var(--gold);letter-spacing:5px;font-size:12px;margin-bottom:22px}
-.hero h1{font-size:65px;line-height:1.1;margin-bottom:24px}
-.hero h1 span,.about h2 span{color:var(--gold)}
-.hero p{color:#ccc;line-height:1.9;margin-bottom:32px}
-.btn{
-display:inline-block;background:var(--gold);color:#111;
-padding:16px 27px;text-decoration:none;font-weight:700;
-font-size:12px;letter-spacing:1px;transition:.3s
-}
-.btn:hover{background:white}
-section{padding:90px 9%}
+.eyebrow{color:#c6a56a;letter-spacing:4px;font-size:11px;margin-bottom:22px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(44px,7vw,82px);line-height:1.12;font-weight:500}
+.hero p{color:#ccc;line-height:1.9;margin:25px 0 32px;max-width:480px;font-size:14px}
+.btn{display:inline-block;padding:15px 27px;background:#c6a56a;color:#111;font-size:11px;font-weight:600;letter-spacing:1.5px;transition:.3s}
+.btn:hover{background:#fff}
+section{padding:95px 9%}
 .section-title{text-align:center;margin-bottom:50px}
-.section-title small{color:var(--gold);letter-spacing:4px}
-.section-title h2{font-size:34px;margin-top:12px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
-.about img{width:100%;height:420px;object-fit:cover}
-.about h2{font-size:35px;margin-bottom:22px}
-.about p{color:#aaa;line-height:2;margin-bottom:20px}
-.services{background:#171717}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#202020;border:1px solid #333;transition:.3s}
-.card:hover{transform:translateY(-7px);border-color:var(--gold)}
-.card img{width:100%;height:230px;object-fit:cover}
-.card-content{padding:25px}
-.card h3{color:var(--gold);margin-bottom:12px}
-.card p{font-size:13px;color:#aaa;line-height:1.8}
-.price{margin-top:20px;font-weight:700;font-size:19px}
-.price span{color:var(--gold)}
+.section-title small{color:#c6a56a;letter-spacing:3px;font-size:10px}
+.section-title h2{font-family:'Playfair Display',serif;font-size:42px;font-weight:500;margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about img{width:100%;height:460px;object-fit:cover}
+.about h2{font-family:'Playfair Display',serif;font-size:42px;font-weight:500;margin:15px 0}
+.about p{color:#aaa;font-size:13px;line-height:2;margin-bottom:20px}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.gallery img{width:100%;height:260px;object-fit:cover;transition:.3s}
-.gallery img:hover{transform:scale(1.02)}
-.booking{
-text-align:center;
-background:linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.85)),
-url('https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1600&q=85') center/cover
-}
-.booking h2{font-size:38px;margin-bottom:20px}
-.booking p{color:#ccc;margin-bottom:30px;line-height:1.8}
-.contact{background:#171717;text-align:center}
-.contact p{color:#aaa;margin:15px 0}
-footer{background:#080808;text-align:center;padding:30px;color:#777;font-size:12px}
-footer span{color:var(--gold)}
-@media(max-width:800px){
-header{height:auto;min-height:75px;flex-wrap:wrap;gap:15px;padding:17px 5%}
-.logo{font-size:19px}
-nav{gap:14px;flex-wrap:wrap}
-nav a{font-size:10px}
-.hero{min-height:550px;padding:70px 7%}
-.hero h1{font-size:43px}
-section{padding:65px 7%}
-.about{grid-template-columns:1fr;gap:30px}
-.about img{height:300px}
-.cards{grid-template-columns:1fr}
-.gallery{grid-template-columns:repeat(2,1fr)}
-.gallery img{height:180px}
-.section-title h2{font-size:27px}
-.booking h2{font-size:29px}
+.gallery img{width:100%;height:330px;object-fit:cover;transition:.4s;filter:brightness(.85)}
+.gallery img:hover{filter:brightness(1);transform:scale(1.015)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service{border:1px solid #292929;padding:35px 25px;text-align:center}
+.service .number{color:#c6a56a;font-family:'Playfair Display',serif;font-size:30px}
+.service h3{font-family:'Playfair Display',serif;font-size:23px;margin:17px 0}
+.service p{color:#999;font-size:12px;line-height:1.8}
+.contact{text-align:center;background:#121212}
+.contact p{color:#aaa;font-size:13px;line-height:2;margin:20px auto 30px}
+footer{padding:28px;text-align:center;color:#777;font-size:10px;letter-spacing:1px;border-top:1px solid #242424}
+footer span{color:#c6a56a}
+@media(max-width:700px){
+ header{height:auto;min-height:75px;padding:18px 5%;flex-wrap:wrap;gap:15px}
+ .logo{font-size:21px}
+ nav{width:100%;justify-content:space-between;gap:8px;font-size:9px}
+ .hero{min-height:570px;padding:65px 7%}
+ section{padding:70px 7%}
+ .about{grid-template-columns:1fr;gap:30px}
+ .about img{height:330px}
+ .gallery{grid-template-columns:1fr 1fr;gap:9px}
+ .gallery img{height:210px}
+ .services{grid-template-columns:1fr}
+ .section-title h2,.about h2{font-size:34px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-<div class="logo">MAKAS STUDIO.</div>
-<nav>
-<a href="#anasayfa">Ana Sayfa</a>
-<a href="#hakkimizda">Hakkımızda</a>
-<a href="#hizmetler">Hizmetler</a>
-<a href="#galeri">Galeri</a>
-<a href="#iletisim">İletişim</a>
-</nav>
+ <a class="logo" href="#">METİN <span>PHOTOGRAPHY</span></a>
+ <nav>
+  <a href="#anasayfa">ANA SAYFA</a>
+  <a href="#hakkimda">HAKKIMDA</a>
+  <a href="#galeri">GALERİ</a>
+  <a href="#hizmetler">HİZMETLER</a>
+  <a href="#iletisim">İLETİŞİM</a>
+ </nav>
 </header>
 
 <div class="hero" id="anasayfa">
-<div class="hero-content">
-<div class="eyebrow">PREMIUM BARBER EXPERIENCE</div>
-<h1>STİLİNİ<br><span>YENİDEN</span><br>KEŞFET.</h1>
-<p>Tarzınızı yansıtan kesimler, profesyonel dokunuşlar ve ayrıcalıklı bir bakım deneyimi. MAKAS STUDIO'da stiliniz bizim imzamız.</p>
-<a href="#randevu" class="btn">RANDEVU OLUŞTUR</a>
-</div>
+ <div class="hero-content">
+  <div class="eyebrow">PROFESYONEL FOTOĞRAFÇILIK</div>
+  <h1>Her Karede<br>Bir Hikâye.</h1>
+  <p>En özel anlarınızı, yıllar boyunca hatırlayacağınız zamansız karelere dönüştürüyorum.</p>
+  <a class="btn" href="#galeri">PORTFOLYOMU KEŞFET</a>
+ </div>
 </div>
 
-<section id="hakkimizda">
-<div class="about">
-<img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1000&q=85" alt="Modern berber salonu">
-<div>
-<div class="eyebrow">BİZ KİMİZ?</div>
-<h2>DETAYLARDAKİ <span>MÜKEMMELLİK.</span></h2>
-<p>MAKAS STUDIO, klasik berber kültürünü modern tarzla buluşturan premium bir kuaför markasıdır.</p>
-<p>Her müşterimize kendi tarzını yansıtabileceği özel bir bakım deneyimi sunmayı hedefliyoruz.</p>
-<a href="#hizmetler" class="btn">HİZMETLERİMİZ</a>
-</div>
-</div>
-</section>
-
-<section class="services" id="hizmetler">
-<div class="section-title">
-<small>HİZMETLERİMİZ</small>
-<h2>PROFESYONEL BAKIM</h2>
-</div>
-<div class="cards">
-<div class="card">
-<img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=85" alt="Saç kesimi">
-<div class="card-content">
-<h3>Saç Kesimi</h3>
-<p>Yüz şeklinize ve tarzınıza uygun profesyonel saç kesimi.</p>
-<div class="price">500 TL <span>/ seans</span></div>
-</div>
-</div>
-<div class="card">
-<img src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=800&q=85" alt="Sakal tasarımı">
-<div class="card-content">
-<h3>Sakal Tasarımı</h3>
-<p>Yüz hatlarınıza uygun şekillendirme ve sakal bakımı.</p>
-<div class="price">300 TL <span>/ seans</span></div>
-</div>
-</div>
-<div class="card">
-<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=85" alt="VIP bakım">
-<div class="card-content">
-<h3>VIP Bakım</h3>
-<p>Saç ve sakal kesimiyle birlikte özel bakım deneyimi.</p>
-<div class="price">800 TL <span>/ seans</span></div>
-</div>
-</div>
-</div>
+<section id="hakkimda">
+ <div class="about">
+  <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1000" alt="Fotoğraf makinesi">
+  <div>
+   <div class="eyebrow">BEN KİMİM?</div>
+   <h2>Merhaba, ben Metin.</h2>
+   <p>Fotoğrafçılığı yalnızca görüntü yakalamak değil, duyguları ve hikâyeleri ölümsüzleştirmek olarak görüyorum.</p>
+   <p>Her çekimde özgünlüğü, estetiği ve detayları ön planda tutuyorum. Amacım sizin için unutulmaz kareler oluşturmak.</p>
+   <a class="btn" href="#iletisim">BENİMLE İLETİŞİME GEÇ</a>
+  </div>
+ </div>
 </section>
 
 <section id="galeri">
-<div class="section-title">
-<small>MAKAS STUDIO</small>
-<h2>STİLİMİZDEN KARELER</h2>
-</div>
-<div class="gallery">
-<img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=85" alt="Berber salonu">
-<img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=85" alt="Saç kesimi">
-<img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=700&q=85" alt="Kuaför">
-<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=85" alt="Erkek bakımı">
-<img src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=700&q=85" alt="Sakal kesimi">
-<img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=700&q=85" alt="Berber ekipmanları">
-</div>
+ <div class="section-title">
+  <small>PORTFOLYO</small>
+  <h2>Seçili Çalışmalar</h2>
+ </div>
+ <div class="gallery">
+  <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800" alt="Portre fotoğrafı">
+  <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800" alt="Düğün fotoğrafı">
+  <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=800" alt="Portre çekimi">
+  <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800" alt="Etkinlik fotoğrafı">
+  <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800" alt="Model fotoğrafı">
+  <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800" alt="Etkinlik çekimi">
+ </div>
 </section>
 
-<section class="booking" id="randevu">
-<div class="eyebrow">SENİN TARZIN, SENİN SEÇİMİN</div>
-<h2>YENİ TARZINA HAZIR MISIN?</h2>
-<p>Randevunu oluştur, MAKAS STUDIO deneyimini keşfet.</p>
-<a class="btn" href="https://wa.me/90XXXXXXXXXX?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">WHATSAPP İLE RANDEVU</a>
+<section id="hizmetler">
+ <div class="section-title">
+  <small>NELER YAPIYORUM?</small>
+  <h2>Fotoğraf Çekimleri</h2>
+ </div>
+ <div class="services">
+  <div class="service">
+   <div class="number">01</div>
+   <h3>Portre Çekimi</h3>
+   <p>Kişisel tarzınızı ve karakterinizi yansıtan özel portreler.</p>
+  </div>
+  <div class="service">
+   <div class="number">02</div>
+   <h3>Düğün Çekimi</h3>
+   <p>Hayatınızın en özel gününden unutulmaz anılar.</p>
+  </div>
+  <div class="service">
+   <div class="number">03</div>
+   <h3>Etkinlik Çekimi</h3>
+   <p>Özel günler, organizasyonlar ve etkinliklerden kareler.</p>
+  </div>
+ </div>
 </section>
 
 <section class="contact" id="iletisim">
-<div class="section-title">
-<small>BİZE ULAŞIN</small>
-<h2>İLETİŞİM</h2>
-</div>
-<p><strong>Adres:</strong> İşletme adresi eklenecek</p>
-<p><strong>Telefon:</strong> Telefon numarası eklenecek</p>
-<p><strong>Çalışma Saatleri:</strong> 09.00 – 21.00 (örnek)</p>
+ <div class="section-title">
+  <small>İLETİŞİM</small>
+  <h2>Birlikte Çalışalım</h2>
+ </div>
+ <p>Çekim ve rezervasyon hakkında bilgi almak için<br>WhatsApp üzerinden bana ulaşabilirsin.</p>
+ <a class="btn" href="https://wa.me/905352514630?text=Merhaba%20Metin%2C%20fotoğraf%20çekimi%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WHATSAPP'TAN ULAŞIN</a>
 </section>
 
 <footer>
-© 2026 <span>MAKAS STUDIO</span> | Tüm hakları saklıdır.
+ © 2026 <span>METİN PHOTOGRAPHY</span> · TÜM HAKLARI SAKLIDIR.
 </footer>
 
 </body>
