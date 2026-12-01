@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>İletişim Bilgileri</title>
+
+    <title>NOCHE | Kişisel Web Sitesi</title>
+
+    <meta name="description" content="NOCHE kişisel web sitesi. Instagram hesaplarıma buradan ulaşabilirsiniz.">
 
     <style>
         * {
@@ -14,41 +17,73 @@
 
         body {
             min-height: 100vh;
-            background: #000;
-            color: #fff;
+            background: #050505;
+            color: white;
             font-family: Arial, sans-serif;
             display: flex;
             justify-content: center;
             align-items: center;
+            padding: 30px 15px;
         }
+
+        /* SOL ÜST LOGO */
+
+        .logo {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            text-align: left;
+        }
+
+        .logo h2 {
+            font-size: 24px;
+            letter-spacing: 4px;
+            font-weight: 700;
+        }
+
+        .logo p {
+            color: #888;
+            font-size: 11px;
+            margin-top: 5px;
+            letter-spacing: 1px;
+        }
+
+        /* ANA ALAN */
 
         .contact {
+            width: 100%;
+            max-width: 400px;
             text-align: center;
-            padding: 30px 20px;
+            margin-top: 35px;
         }
 
-        h1 {
-            font-size: 32px;
+        .contact h1 {
+            font-size: 30px;
             margin-bottom: 30px;
+            letter-spacing: 1px;
         }
+
+        /* INSTAGRAM KARTLARI */
 
         .insta-card {
             display: flex;
             flex-direction: column;
             align-items: center;
-            text-decoration: none;
-            color: white;
+            width: 100%;
             padding: 18px;
-            border: 1px solid #333;
-            border-radius: 18px;
-            background: #111;
             margin-bottom: 20px;
-            transition: 0.3s;
+            background: #111;
+            border: 1px solid #292929;
+            border-radius: 18px;
+            color: white;
+            text-decoration: none;
+            transition: 0.3s ease;
         }
 
         .insta-card:hover {
             transform: translateY(-5px);
             border-color: #777;
+            background: #151515;
         }
 
         .insta-card img {
@@ -56,7 +91,7 @@
             height: 230px;
             object-fit: cover;
             border-radius: 14px;
-            margin-bottom: 18px;
+            margin-bottom: 17px;
         }
 
         .username {
@@ -65,39 +100,92 @@
         }
 
         .instagram-label {
-            color: #aaa;
-            font-size: 14px;
+            color: #999;
+            font-size: 13px;
             margin-top: 7px;
         }
+
+        /* ALT YAZI */
+
+        footer {
+            margin-top: 25px;
+            color: #555;
+            font-size: 12px;
+        }
+
+        /* TELEFON UYUMLULUĞU */
+
+        @media (max-width: 450px) {
+            .logo {
+                top: 18px;
+                left: 18px;
+            }
+
+            .logo h2 {
+                font-size: 21px;
+            }
+
+            .contact h1 {
+                font-size: 26px;
+            }
+
+            .insta-card img {
+                width: 200px;
+                height: 200px;
+            }
+        }
+
     </style>
 </head>
 
 <body>
 
+    <!-- SOL ÜST LOGO -->
+
+    <div class="logo">
+        <h2>NOCHE</h2>
+        <p>Kişisel Web Sitesi</p>
+    </div>
+
+    <!-- İLETİŞİM BÖLÜMÜ -->
+
     <main class="contact">
+
         <h1>İletişim Bilgileri</h1>
+
+        <!-- İLK INSTAGRAM -->
 
         <a class="insta-card"
            href="https://www.instagram.com/yusufnp1/"
-           target="_blank">
+           target="_blank"
+           rel="noopener noreferrer">
 
             <img src="https://nochetap.github.io/yusuf.jpg"
-                 alt="Instagram fotoğrafı">
+                 alt="Instagram profil fotoğrafı">
 
             <span class="username">@yusufnp1</span>
             <span class="instagram-label">Instagram</span>
+
         </a>
+
+        <!-- İKİNCİ INSTAGRAM -->
 
         <a class="insta-card"
            href="https://www.instagram.com/efeee.is/"
-           target="_blank">
+           target="_blank"
+           rel="noopener noreferrer">
 
             <img src="https://nochetap.github.io/yusuf.jpg"
-                 alt="Instagram fotoğrafı">
+                 alt="Instagram profil fotoğrafı">
 
             <span class="username">@efeee.is</span>
             <span class="instagram-label">Instagram</span>
+
         </a>
+
+        <footer>
+            © 2026 NOCHE
+        </footer>
 
     </main>
 
