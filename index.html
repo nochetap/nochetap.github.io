@@ -1,3 +1,41 @@
-<a href="https://www.instagram.com/yusufnp1/" target="_blank" rel="noopener noreferrer">
-  Instagram
-</a>
+<div class="instagram-container">
+  <a href="https://www.instagram.com/yusufnp1/"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="instagram-button">
+    <span class="instagram-icon">◎</span>
+    <span>@yusufnp1</span>
+  </a>
+</div>
+
+<style>
+.instagram-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.instagram-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #111;
+  color: white;
+  border: 1px solid #333;
+  padding: 14px 28px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.instagram-button:hover {
+  background: #252525;
+  border-color: #777;
+  transform: translateY(-3px);
+}
+
+.instagram-icon {
+  font-size: 25px;
+}
+</style>
