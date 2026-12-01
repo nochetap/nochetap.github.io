@@ -1,204 +1,208 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOCHE | Kişisel Web Sitesi</title>
 
-    <title>NOCHE | Kişisel Web Sitesi</title>
-    <meta name="description" content="NOCHE kişisel web sitesi ve Instagram hesapları.">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+body {
+    min-height: 100vh;
+    background: #050505;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 25px;
+}
 
-        body {
-            min-height: 100vh;
-            background: #050505;
-            color: white;
-            font-family: Arial, sans-serif;
-            padding: 30px 18px;
-        }
+/* SOL ÜST LOGO */
 
-        /* SOL ÜST LOGO */
+.logo {
+    position: absolute;
+    top: 25px;
+    left: 28px;
+}
 
-        .logo {
-            position: absolute;
-            top: 25px;
-            left: 28px;
-            text-align: left;
-        }
+.logo h2 {
+    font-size: 36px;
+    letter-spacing: 6px;
+}
 
-        .logo h2 {
-            font-size: 36px;
-            letter-spacing: 6px;
-            font-weight: bold;
-        }
+.logo p {
+    font-size: 18px;
+    color: #999;
+    margin-top: 7px;
+}
 
-        .logo p {
-            font-size: 18px;
-            color: #999;
-            margin-top: 7px;
-        }
+/* ANA ALAN */
 
-        /* ORTA ALAN */
+.contact {
+    width: 100%;
+    max-width: 750px;
+    margin: 105px auto 0;
+    text-align: center;
+}
 
-        .contact {
-            width: 100%;
-            max-width: 500px;
-            margin: 130px auto 0;
-            text-align: center;
-        }
+.contact h1 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
 
-        .contact h1 {
-            font-size: 30px;
-            margin-bottom: 30px;
-        }
+/* ARAMA */
 
-        /* ARAMA ÇUBUĞU */
+.search-box {
+    max-width: 500px;
+    margin: 0 auto 30px;
+}
 
-        .search-box {
-            width: 100%;
-            margin-bottom: 25px;
-        }
+.search-box input {
+    width: 100%;
+    padding: 14px 18px;
+    background: #151515;
+    border: 1px solid #333;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
 
-        .search-box input {
-            width: 100%;
-            padding: 15px 18px;
-            background: #151515;
-            border: 1px solid #333;
-            border-radius: 14px;
-            color: white;
-            font-size: 17px;
-            outline: none;
-        }
+.search-box input:focus {
+    border-color: #888;
+}
 
-        .search-box input:focus {
-            border-color: #888;
-        }
+.search-box input::placeholder {
+    color: #888;
+}
 
-        .search-box input::placeholder {
-            color: #888;
-        }
+/* HESAPLARI YAN YANA DİZ */
 
-        /* INSTAGRAM KARTLARI */
+.accounts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
 
-        .insta-card {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 100%;
-            padding: 18px;
-            margin-bottom: 20px;
-            background: #111;
-            border: 1px solid #303030;
-            border-radius: 18px;
-            color: white;
-            text-decoration: none;
-            transition: 0.3s;
-        }
+/* HESAP KARTI */
 
-        .insta-card:hover {
-            transform: translateY(-5px);
-            border-color: #888;
-            background: #171717;
-        }
+.insta-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #111;
+    border: 1px solid #303030;
+    border-radius: 16px;
+    color: white;
+    text-decoration: none;
+    text-align: left;
+    transition: 0.3s;
+    min-width: 0;
+}
 
-        .insta-card img {
-            width: 230px;
-            height: 230px;
-            object-fit: cover;
-            border-radius: 14px;
-            margin-bottom: 17px;
-        }
+.insta-card:hover {
+    transform: translateY(-4px);
+    border-color: #888;
+    background: #171717;
+}
 
-        .username {
-            font-size: 20px;
-            font-weight: bold;
-        }
+.insta-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
 
-        .instagram-label {
-            color: #aaa;
-            font-size: 14px;
-            margin-top: 7px;
-        }
+.account-info {
+    min-width: 0;
+}
 
-        /* ARAMA SONUCU */
+.username {
+    font-size: 17px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
 
-        .no-result {
-            display: none;
-            color: #aaa;
-            font-size: 16px;
-            padding: 20px;
-        }
+.instagram-label {
+    color: #999;
+    font-size: 13px;
+    margin-top: 8px;
+}
 
-        footer {
-            margin-top: 30px;
-            color: #666;
-            font-size: 13px;
-        }
+.no-result {
+    display: none;
+    color: #aaa;
+    padding: 20px;
+}
 
-        /* TELEFON UYUMLULUĞU */
+footer {
+    margin-top: 35px;
+    color: #666;
+    font-size: 13px;
+}
 
-        @media (max-width: 450px) {
-            .logo {
-                top: 20px;
-                left: 20px;
-            }
+/* TELEFON UYUMLULUĞU */
 
-            .logo h2 {
-                font-size: 36px;
-            }
+@media (max-width: 600px) {
+    body {
+        padding: 18px;
+    }
 
-            .logo p {
-                font-size: 18px;
-            }
+    .logo {
+        top: 18px;
+        left: 18px;
+    }
 
-            .contact {
-                margin-top: 130px;
-            }
+    .logo h2 {
+        font-size: 36px;
+    }
 
-            .contact h1 {
-                font-size: 30px;
-            }
+    .logo p {
+        font-size: 18px;
+    }
 
-            .insta-card img {
-                width: 210px;
-                height: 210px;
-            }
-        }
-    </style>
+    .contact {
+        margin-top: 115px;
+    }
+
+    .accounts {
+        grid-template-columns: 1fr;
+    }
+
+    .insta-card img {
+        width: 85px;
+        height: 85px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <!-- SOL ÜST LOGO -->
+<div class="logo">
+    <h2>NOCHE</h2>
+    <p>Kişisel Web Sitesi</p>
+</div>
 
-    <div class="logo">
-        <h2>NOCHE</h2>
-        <p>Kişisel Web Sitesi</p>
+<main class="contact">
+
+    <h1>İletişim Bilgileri</h1>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Instagram hesabı ara..."
+            oninput="searchAccounts()">
     </div>
 
-    <!-- ANA İÇERİK -->
-
-    <main class="contact">
-
-        <h1>İletişim Bilgileri</h1>
-
-        <!-- ARAMA -->
-
-        <div class="search-box">
-            <input
-                type="text"
-                id="searchInput"
-                placeholder="Instagram hesabı ara..."
-                oninput="searchAccounts()"
-            >
-        </div>
-
-        <!-- BİRİNCİ HESAP -->
+    <div class="accounts">
 
         <a class="insta-card"
            href="https://www.instagram.com/yusufnp1/"
@@ -206,16 +210,14 @@
            rel="noopener noreferrer"
            data-search="yusufnp1 yusuf">
 
-            <img
-                src="https://nochetap.github.io/yusuf.jpg"
-                alt="Instagram fotoğrafı">
+            <img src="https://nochetap.github.io/yusuf.jpg"
+                 alt="Yusuf Instagram fotoğrafı">
 
-            <span class="username">@yusufnp1</span>
-            <span class="instagram-label">Instagram</span>
-
+            <div class="account-info">
+                <div class="username">@yusufnp1</div>
+                <div class="instagram-label">Instagram</div>
+            </div>
         </a>
-
-        <!-- İKİNCİ HESAP -->
 
         <a class="insta-card"
            href="https://www.instagram.com/efeee.is/"
@@ -223,52 +225,48 @@
            rel="noopener noreferrer"
            data-search="efeee.is efe">
 
-            <img
-                src="https://nochetap.github.io/yusuf.jpg"
-                alt="Instagram fotoğrafı">
+            <img src="https://nochetap.github.io/yusuf.jpg"
+                 alt="Efe Instagram fotoğrafı">
 
-            <span class="username">@efeee.is</span>
-            <span class="instagram-label">Instagram</span>
-
+            <div class="account-info">
+                <div class="username">@efeee.is</div>
+                <div class="instagram-label">Instagram</div>
+            </div>
         </a>
 
-        <div class="no-result" id="noResult">
-            Hesap bulunamadı.
-        </div>
+    </div>
 
-        <footer>
-            © 2026 NOCHE
-        </footer>
+    <div class="no-result" id="noResult">
+        Hesap bulunamadı.
+    </div>
 
-    </main>
+    <footer>© 2026 NOCHE</footer>
 
-    <!-- ARAMA SİSTEMİ -->
+</main>
 
-    <script>
-        function searchAccounts() {
-            const input = document
-                .getElementById("searchInput")
-                .value.toLowerCase()
-                .trim();
+<script>
+function searchAccounts() {
+    const input = document.getElementById("searchInput")
+        .value.toLowerCase().trim();
 
-            const cards = document.querySelectorAll(".insta-card");
-            let visibleCount = 0;
+    const cards = document.querySelectorAll(".insta-card");
+    let visibleCount = 0;
 
-            cards.forEach(card => {
-                const keywords = card.dataset.search.toLowerCase();
+    cards.forEach(card => {
+        const keywords = card.dataset.search.toLowerCase();
 
-                if (keywords.includes(input)) {
-                    card.style.display = "flex";
-                    visibleCount++;
-                } else {
-                    card.style.display = "none";
-                }
-            });
-
-            document.getElementById("noResult").style.display =
-                visibleCount === 0 ? "block" : "none";
+        if (keywords.includes(input)) {
+            card.style.display = "flex";
+            visibleCount++;
+        } else {
+            card.style.display = "none";
         }
-    </script>
+    });
+
+    document.getElementById("noResult").style.display =
+        visibleCount === 0 ? "block" : "none";
+}
+</script>
 
 </body>
 </html>
