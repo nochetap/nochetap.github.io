@@ -3,297 +3,195 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAKAS STUDIO | Premium Barber</title>
+<meta name="description" content="MAKAS STUDIO - Profesyonel erkek kuaförü ve premium bakım deneyimi.">
 
-<title>YUSUF | Kişisel Web Sitesi</title>
-<meta name="description" content="Yusuf'un kişisel web sitesi ve Instagram hesapları.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Montserrat,sans-serif;background:#101010;color:white}
+:root{--gold:#c9a45c}
+header{
+height:85px;display:flex;align-items:center;
+justify-content:space-between;padding:0 8%;
+background:#080808;position:sticky;top:0;z-index:10;
+border-bottom:1px solid #292929
 }
-
-body {
-    min-height: 100vh;
-    background: #050505;
-    color: white;
-    font-family: Arial, sans-serif;
-    padding: 25px;
+.logo{font-size:23px;font-weight:800;letter-spacing:3px;color:var(--gold)}
+nav{display:flex;gap:25px}
+nav a{color:#ddd;text-decoration:none;font-size:12px}
+nav a:hover{color:var(--gold)}
+.hero{
+min-height:620px;display:flex;align-items:center;padding:80px 10%;
+background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.3)),
+url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=85') center/cover
 }
-
-/* SOL ÜST LOGO */
-
-.logo {
-    position: absolute;
-    top: 25px;
-    left: 28px;
-    text-align: left;
+.hero-content{max-width:650px}
+.eyebrow{color:var(--gold);letter-spacing:5px;font-size:12px;margin-bottom:22px}
+.hero h1{font-size:65px;line-height:1.1;margin-bottom:24px}
+.hero h1 span,.about h2 span{color:var(--gold)}
+.hero p{color:#ccc;line-height:1.9;margin-bottom:32px}
+.btn{
+display:inline-block;background:var(--gold);color:#111;
+padding:16px 27px;text-decoration:none;font-weight:700;
+font-size:12px;letter-spacing:1px;transition:.3s
 }
-
-.logo h2 {
-    font-size: 30px;
-    letter-spacing: 5px;
-    font-weight: bold;
+.btn:hover{background:white}
+section{padding:90px 9%}
+.section-title{text-align:center;margin-bottom:50px}
+.section-title small{color:var(--gold);letter-spacing:4px}
+.section-title h2{font-size:34px;margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about img{width:100%;height:420px;object-fit:cover}
+.about h2{font-size:35px;margin-bottom:22px}
+.about p{color:#aaa;line-height:2;margin-bottom:20px}
+.services{background:#171717}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#202020;border:1px solid #333;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:var(--gold)}
+.card img{width:100%;height:230px;object-fit:cover}
+.card-content{padding:25px}
+.card h3{color:var(--gold);margin-bottom:12px}
+.card p{font-size:13px;color:#aaa;line-height:1.8}
+.price{margin-top:20px;font-weight:700;font-size:19px}
+.price span{color:var(--gold)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery img{width:100%;height:260px;object-fit:cover;transition:.3s}
+.gallery img:hover{transform:scale(1.02)}
+.booking{
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.85)),
+url('https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1600&q=85') center/cover
 }
-
-.logo p {
-    font-size: 19px;
-    font-weight: 600;
-    color: #ddd;
-    margin-top: 6px;
-    letter-spacing: 0.5px;
-}
-
-/* ANA ALAN */
-
-.contact {
-    width: 100%;
-    max-width: 750px;
-    margin: 105px auto 0;
-    text-align: center;
-}
-
-.contact h1 {
-    font-size: 25px;
-    margin-bottom: 20px;
-    font-weight: 600;
-}
-
-/* ARAMA ÇUBUĞU */
-
-.search-box {
-    max-width: 500px;
-    margin: 0 auto 30px;
-}
-
-.search-box input {
-    width: 100%;
-    padding: 14px 18px;
-    background: #151515;
-    border: 1px solid #333;
-    border-radius: 12px;
-    color: white;
-    font-size: 16px;
-    outline: none;
-}
-
-.search-box input:focus {
-    border-color: #888;
-}
-
-.search-box input::placeholder {
-    color: #888;
-}
-
-/* INSTAGRAM HESAPLARI */
-
-.accounts {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-}
-
-.insta-card {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding: 15px;
-    background: #111;
-    border: 1px solid #303030;
-    border-radius: 16px;
-    color: white;
-    text-decoration: none;
-    text-align: left;
-    transition: 0.3s;
-    min-width: 0;
-}
-
-.insta-card:hover {
-    transform: translateY(-4px);
-    border-color: #888;
-    background: #171717;
-}
-
-.insta-card img {
-    width: 90px;
-    height: 90px;
-    object-fit: cover;
-    border-radius: 12px;
-    flex-shrink: 0;
-}
-
-.account-info {
-    min-width: 0;
-}
-
-.username {
-    font-size: 17px;
-    font-weight: bold;
-    overflow-wrap: anywhere;
-}
-
-.instagram-label {
-    color: #999;
-    font-size: 13px;
-    margin-top: 8px;
-}
-
-/* ARAMA SONUCU */
-
-.no-result {
-    display: none;
-    color: #aaa;
-    padding: 20px;
-}
-
-/* ALT YAZI */
-
-footer {
-    margin-top: 35px;
-    color: #777;
-    font-size: 13px;
-    letter-spacing: 0.3px;
-}
-
-/* TELEFON UYUMLULUĞU */
-
-@media (max-width: 600px) {
-    body {
-        padding: 18px;
-    }
-
-    .logo {
-        top: 18px;
-        left: 18px;
-    }
-
-    .logo h2 {
-        font-size: 30px;
-    }
-
-    .logo p {
-        font-size: 19px;
-    }
-
-    .contact {
-        margin-top: 115px;
-    }
-
-    .accounts {
-        grid-template-columns: 1fr;
-    }
-
-    .insta-card img {
-        width: 85px;
-        height: 85px;
-    }
+.booking h2{font-size:38px;margin-bottom:20px}
+.booking p{color:#ccc;margin-bottom:30px;line-height:1.8}
+.contact{background:#171717;text-align:center}
+.contact p{color:#aaa;margin:15px 0}
+footer{background:#080808;text-align:center;padding:30px;color:#777;font-size:12px}
+footer span{color:var(--gold)}
+@media(max-width:800px){
+header{height:auto;min-height:75px;flex-wrap:wrap;gap:15px;padding:17px 5%}
+.logo{font-size:19px}
+nav{gap:14px;flex-wrap:wrap}
+nav a{font-size:10px}
+.hero{min-height:550px;padding:70px 7%}
+.hero h1{font-size:43px}
+section{padding:65px 7%}
+.about{grid-template-columns:1fr;gap:30px}
+.about img{height:300px}
+.cards{grid-template-columns:1fr}
+.gallery{grid-template-columns:repeat(2,1fr)}
+.gallery img{height:180px}
+.section-title h2{font-size:27px}
+.booking h2{font-size:29px}
 }
 </style>
 </head>
 
 <body>
 
-<!-- SOL ÜST BAŞLIK -->
+<header>
+<div class="logo">MAKAS STUDIO.</div>
+<nav>
+<a href="#anasayfa">Ana Sayfa</a>
+<a href="#hakkimizda">Hakkımızda</a>
+<a href="#hizmetler">Hizmetler</a>
+<a href="#galeri">Galeri</a>
+<a href="#iletisim">İletişim</a>
+</nav>
+</header>
 
-<div class="logo">
-    <h2>YUSUF</h2>
-    <p>Kişisel Web Sitesi</p>
+<div class="hero" id="anasayfa">
+<div class="hero-content">
+<div class="eyebrow">PREMIUM BARBER EXPERIENCE</div>
+<h1>STİLİNİ<br><span>YENİDEN</span><br>KEŞFET.</h1>
+<p>Tarzınızı yansıtan kesimler, profesyonel dokunuşlar ve ayrıcalıklı bir bakım deneyimi. MAKAS STUDIO'da stiliniz bizim imzamız.</p>
+<a href="#randevu" class="btn">RANDEVU OLUŞTUR</a>
+</div>
 </div>
 
-<!-- ANA İÇERİK -->
+<section id="hakkimizda">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1000&q=85" alt="Modern berber salonu">
+<div>
+<div class="eyebrow">BİZ KİMİZ?</div>
+<h2>DETAYLARDAKİ <span>MÜKEMMELLİK.</span></h2>
+<p>MAKAS STUDIO, klasik berber kültürünü modern tarzla buluşturan premium bir kuaför markasıdır.</p>
+<p>Her müşterimize kendi tarzını yansıtabileceği özel bir bakım deneyimi sunmayı hedefliyoruz.</p>
+<a href="#hizmetler" class="btn">HİZMETLERİMİZ</a>
+</div>
+</div>
+</section>
 
-<main class="contact">
+<section class="services" id="hizmetler">
+<div class="section-title">
+<small>HİZMETLERİMİZ</small>
+<h2>PROFESYONEL BAKIM</h2>
+</div>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=85" alt="Saç kesimi">
+<div class="card-content">
+<h3>Saç Kesimi</h3>
+<p>Yüz şeklinize ve tarzınıza uygun profesyonel saç kesimi.</p>
+<div class="price">500 TL <span>/ seans</span></div>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=800&q=85" alt="Sakal tasarımı">
+<div class="card-content">
+<h3>Sakal Tasarımı</h3>
+<p>Yüz hatlarınıza uygun şekillendirme ve sakal bakımı.</p>
+<div class="price">300 TL <span>/ seans</span></div>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=85" alt="VIP bakım">
+<div class="card-content">
+<h3>VIP Bakım</h3>
+<p>Saç ve sakal kesimiyle birlikte özel bakım deneyimi.</p>
+<div class="price">800 TL <span>/ seans</span></div>
+</div>
+</div>
+</div>
+</section>
 
-    <h1>İletişim Bilgileri</h1>
+<section id="galeri">
+<div class="section-title">
+<small>MAKAS STUDIO</small>
+<h2>STİLİMİZDEN KARELER</h2>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=85" alt="Berber salonu">
+<img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=85" alt="Saç kesimi">
+<img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=700&q=85" alt="Kuaför">
+<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=85" alt="Erkek bakımı">
+<img src="https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=700&q=85" alt="Sakal kesimi">
+<img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=700&q=85" alt="Berber ekipmanları">
+</div>
+</section>
 
-    <!-- ARAMA ÇUBUĞU -->
+<section class="booking" id="randevu">
+<div class="eyebrow">SENİN TARZIN, SENİN SEÇİMİN</div>
+<h2>YENİ TARZINA HAZIR MISIN?</h2>
+<p>Randevunu oluştur, MAKAS STUDIO deneyimini keşfet.</p>
+<a class="btn" href="https://wa.me/90XXXXXXXXXX?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">WHATSAPP İLE RANDEVU</a>
+</section>
 
-    <div class="search-box">
-        <input
-            type="text"
-            id="searchInput"
-            placeholder="Instagram hesabı ara..."
-            oninput="searchAccounts()">
-    </div>
+<section class="contact" id="iletisim">
+<div class="section-title">
+<small>BİZE ULAŞIN</small>
+<h2>İLETİŞİM</h2>
+</div>
+<p><strong>Adres:</strong> İşletme adresi eklenecek</p>
+<p><strong>Telefon:</strong> Telefon numarası eklenecek</p>
+<p><strong>Çalışma Saatleri:</strong> 09.00 – 21.00 (örnek)</p>
+</section>
 
-    <!-- INSTAGRAM HESAPLARI -->
-
-    <div class="accounts">
-
-        <a class="insta-card"
-           href="https://www.instagram.com/yusufnp1/"
-           target="_blank"
-           rel="noopener noreferrer"
-           data-search="yusufnp1 yusuf">
-
-            <img
-                src="https://nochetap.github.io/yusuf.jpg"
-                alt="Yusuf Instagram fotoğrafı">
-
-            <div class="account-info">
-                <div class="username">@yusufnp1</div>
-                <div class="instagram-label">Instagram</div>
-            </div>
-
-        </a>
-
-        <a class="insta-card"
-           href="https://www.instagram.com/efeee.is/"
-           target="_blank"
-           rel="noopener noreferrer"
-           data-search="efeee.is efe">
-
-            <img
-                src="https://nochetap.github.io/yusuf.jpg"
-                alt="Efe Instagram fotoğrafı">
-
-            <div class="account-info">
-                <div class="username">@efeee.is</div>
-                <div class="instagram-label">Instagram</div>
-            </div>
-
-        </a>
-
-    </div>
-
-    <div class="no-result" id="noResult">
-        Hesap bulunamadı.
-    </div>
-
-    <footer>
-        © 2026 YUSUF - Tüm hakları saklıdır.
-    </footer>
-
-</main>
-
-<!-- ARAMA SİSTEMİ -->
-
-<script>
-function searchAccounts() {
-    const input = document
-        .getElementById("searchInput")
-        .value.toLowerCase()
-        .trim();
-
-    const cards = document.querySelectorAll(".insta-card");
-    let visibleCount = 0;
-
-    cards.forEach(card => {
-        const keywords = card.dataset.search.toLowerCase();
-
-        if (keywords.includes(input)) {
-            card.style.display = "flex";
-            visibleCount++;
-        } else {
-            card.style.display = "none";
-        }
-    });
-
-    document.getElementById("noResult").style.display =
-        visibleCount === 0 ? "block" : "none";
-}
-</script>
+<footer>
+© 2026 <span>MAKAS STUDIO</span> | Tüm hakları saklıdır.
+</footer>
 
 </body>
 </html>
