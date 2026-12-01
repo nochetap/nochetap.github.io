@@ -1,37 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="tr">
 <head>
-    <title>Güvenli Giriş Paneli</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nochetap | Kişisel Web Sitesi</title>
     <style>
-        body { background-color: #121212; color: white; font-family: Arial; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
-        .giris-kutusu { background-color: #1e1e1e; padding: 30px; border-radius: 10px; box-shadow: 0 0 15px rgba(0, 255, 136, 0.2); width: 300px; text-align: center; }
-        input { width: 90%; padding: 10px; margin: 10px 0; border: none; border-radius: 5px; background-color: #2c2c2c; color: white; }
-        button { width: 97%; padding: 10px; background-color: #00ff88; color: black; font-weight: bold; border: none; border-radius: 5px; cursor: pointer; margin-top: 10px; }
-        #mesaj { margin-top: 15px; font-weight: bold; }
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .kapsayici {
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 20px;
+        }
+        header {
+            border-bottom: 1px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #00ff88;
+            margin: 0;
+        }
+        .kart {
+            background-color: #1e1e1e;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #ffffff;
+            margin-top: 0;
+            font-size: 1.2rem;
+        }
+        footer {
+            text-align: center;
+            color: #777;
+            font-size: 0.9rem;
+            margin-top: 50px;
+        }
     </style>
 </head>
 <body>
-    <div class="giris-kutusu">
-        <h2>Sisteme Giriş</h2>
-        <form onsubmit="kontrolEt(event)">
-            <input type="text" id="kadi" placeholder="Kullanıcı Adınız" required>
-            <input type="password" id="sifre" placeholder="Şifreniz" required>
-            <button type="submit">Giriş Yap</button>
-        </form>
-        <p id="mesaj"></p>
+
+    <div class="kapsayici">
+        <header>
+            <h1>Merhaba, Ben Nochetap</h1>
+            <p>Siber Güvenlik Öğrencisi & Teknoloji Meraklısı</p>
+        </header>
+
+        <div class="kart">
+            <h2>Hakkımda</h2>
+            <p>Bu benim kendi kodladığım ilk kişisel web sitem. Burada siber güvenlik, Linux ve ağ teknolojileri üzerine öğrendiğim notları paylaşıyorum.</p>
+        </div>
+
+        <div class="kart">
+            <h2>Çalışma Alanlarım</h2>
+            <ul>
+                <li>Kali Linux ve Terminal Kullanımı</li>
+                <li>Ağ Taraması ve Güvenlik Testleri</li>
+                <li>Web Teknolojileri (HTML, CSS, JavaScript)</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>© 2026 Nochetap - Tüm Hakları Saklıdır.</p>
+        </footer>
     </div>
-    <script>
-        function kontrolEt(event) {
-            event.preventDefault();
-            var kullanici = document.getElementById("kadi").value;
-            var parola = document.getElementById("sifre").value;
-            if (kullanici === "admin" && parola === "Siber2026!") {
-                window.location.href = "panel.html";
-            } else {
-                document.getElementById("mesaj").style.color = "#ff4444";
-                document.getElementById("mesaj").innerText = "Hatalı kullanıcı adı veya şifre!";
-            }
-        }
-    </script>
+
 </body>
 </html>
